@@ -1,0 +1,38 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Mon CV{% endblock %}
+
+{% block body %}
+<div class="alert alert-info text-center">
+    <h2>Futur Administrateur Réseaux & Sécurité</h2>
+    <p>À la recherche d'une alternance</p>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <h4>Formations</h4>
+        <ul>
+            <li>BUT Réseaux et Télécommunications – IUT</li>
+            <li>Baccalauréat – Mention Bien</li>
+        </ul>
+    </div>
+
+    <div class="col-md-6">
+        <h4>Compétences</h4>
+        <ul>
+            <li>Réseaux Cisco</li>
+            <li>Linux / Windows Server</li>
+            <li>Symfony / HTML / CSS</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
+
+{% block javascripts %}
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('print') === 'true') {
+        setTimeout(() => window.print(), 500);
+    }
+</script>
+{% endblock %}
