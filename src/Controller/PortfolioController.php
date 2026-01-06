@@ -3,12 +3,13 @@
 namespace App\Controller;
 
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
-use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Annotation\Route;
+use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\Extension\Core\Type\EmailType;
 use Symfony\Component\Form\Extension\Core\Type\SubmitType;
+use Symfony\Component\HttpFoundation\ResponseHeaderBag;
 
 class PortfolioController extends AbstractController
 {
@@ -30,29 +31,27 @@ class PortfolioController extends AbstractController
         return $this->render('portfolio/portfolio.html.twig');
     }
 
-    #[Route('/hobbies', name: 'app_hobbies')]
-    public function hobbies(): Response
-    {
-        return $this->render('portfolio/hobbies.html.twig');
-    }
-
     #[Route('/register', name: 'app_register')]
     public function register(Request $request): Response
     {
         $form = $this->createFormBuilder()
-            ->add('nom', TextType::class)
-            ->add('prenom', TextType::class)
-            ->add('email', EmailType::class)
+            ->add('nom', TextType::class, ['label' => 'Nom'])
+            ->add('prenom', TextType::class, ['label' => 'Prénom'])
+            ->add('email', EmailType::class, ['label' => 'Email'])
             ->add('save', SubmitType::class, [
-                'label' => 'Accéder au CV Imprimable',
-                'attr' => ['class' => 'btn btn-primary mt-3']
+                'label' => 'Accéder au CV', 
+                'attr' => ['class' => 'btn btn-success mt-3']
             ])
             ->getForm();
 
         $form->handleRequest($request);
 
         if ($form->isSubmitted() && $form->isValid()) {
-            return $this->redirectToRoute('app_cv', ['print' => 'true']);
+            // Chemin vers ton CV PDF
+            $pdfPath = $this->getParameter('kernel.project_dir') . '/public/files/Yacine_Bensmail_CV.pdf';
+
+            // Téléchargement direct du PDF
+            return $this->file($pdfPath, 'Yacine_Bensmail_CV.pdf', ResponseHeaderBag::DISPOSITION_ATTACHMENT);
         }
 
         return $this->render('portfolio/register.html.twig', [

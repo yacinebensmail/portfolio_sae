@@ -1,28 +1,153 @@
 {% extends 'base.html.twig' %}
-{% block title %}Mon E-Portfolio{% endblock %}
+
+{% block title %}Portfolio - Compétences BUT R&T{% endblock %}
 
 {% block body %}
-<h2>Mon Portfolio de Compétences</h2>
-<p>Justification de mes compétences via mes projets (SAE).</p>
+<div class="container mt-4">
 
-<table class="table table-hover">
-  <thead>
-    <tr class="table-primary">
-      <th scope="col">Compétence</th>
-      <th scope="col">Niveau</th>
-      <th scope="col">Preuve (Lien)</th>
-      <th scope="col">Analyse Réflexive</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th scope="row">RT1 - Administrer les réseaux</th>
-      <td>Niveau 2 - Intermédiaire</td>
-      <td><a href="#" class="btn btn-sm btn-outline-info">Compte-rendu TP Routage</a></td>
-      <td>
-          Lors de la SAE 1.01, j'ai appris à configurer un routeur Cisco... 
-          </td>
-    </tr>
-    </tbody>
-</table>
+    <div class="row mb-5 text-center">
+        <div class="col-lg-10 mx-auto">
+            <h1 class="display-4 fw-bold text-primary">Mon Portfolio de Compétences</h1>
+            <p class="lead text-muted">
+                Suivi de mon acquisition des compétences du BUT 1 Réseaux & Télécommunications.
+                Retrouvez ici mes preuves et analyses réflexives.
+            </p>
+        </div>
+    </div>
+
+    <div class="alert alert-light border d-flex justify-content-center gap-4 mb-4 shadow-sm">
+        <span><i class="bi bi-circle"></i> Non acquis</span>
+        <span><i class="bi bi-circle-half text-warning"></i> En cours</span>
+        <span><i class="bi bi-check-circle-fill text-success"></i> Acquis</span>
+    </div>
+
+    <div class="table-responsive shadow-sm rounded">
+        <table class="table table-hover align-middle bg-white table-bordered">
+            <thead class="bg-primary text-white text-center align-middle">
+                <tr>
+                    <th style="width: 10%;">Compétence</th>
+                    <th style="width: 50%;">Apprentissages Critiques (AC)</th>
+                    <th style="width: 15%;">Niveau</th>
+                    <th style="width: 25%;">Justificatifs</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr class="table-primary fw-bold">
+                    <td colspan="4" class="text-center text-uppercase">
+                        RT1 - Administrer les réseaux et l'Internet
+                    </td>
+                </tr>
+
+                <tr>
+                    <td rowspan="6" class="fw-bold text-primary text-center bg-light">RT1</td>
+                    <td>AC11.01 - Maîtriser les lois fondamentales de l'électricité (Habilitation électrique)</td>
+                    <td class="text-center"><span class="badge bg-success">Acquis</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/1Ame5YSMTL7h2f_2Nh8LTgyNgqM1Oeev3YBIue-Ffeyo/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/1fMF0gcwugm89ODzG7OCfHQX9lsyyqWYBY12AtP5MoMo/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>AC11.02 - Comprendre l'architecture et les fondements des systèmes numériques</td>
+                    <td class="text-center"><span class="badge bg-success">Acquis</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/1GNfENpy75f4RljC2XFgp0k_Jw5pPIbZ_N7CZmEXqXHE/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/19YpSmzrPUOUqWNBSTfRRfWQ_4rdNNTEwGX-0j8sOL7I/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>AC11.03 - Configurer les fonctions de base du réseau local</td>
+                    <td class="text-center"><span class="badge bg-warning text-dark">En cours</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/1gUVu-910AhotIqPTnMfL5TKaspUKLxnzt4gDbbKP-NA/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/1exGKOTFKtzfw__v3B0MzQvgwTjwjAIe-3vfNGWR_8N4/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>AC11.04 - Maîtriser les systèmes d'exploitation (Linux / Windows)</td>
+                    <td class="text-center"><span class="badge bg-warning text-dark">En cours</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/1NOJ9j72_ECQxvfcq7w8oydryCPjoTJQ3bOe8e4IfzgA/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/1_e1_-zkVqvL8LC3mAdQ56_yUKAd_EcyX8qrorUyIoxk/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>AC11.05 - Identifier les dysfonctionnements du réseau local</td>
+                    <td class="text-center"><span class="badge bg-light text-dark border">Non évalué</span></td>
+                    <td class="text-center">
+                        <button class="btn btn-sm btn-outline-secondary mb-1 disabled">Preuve</button>
+                        <button class="btn btn-sm btn-outline-secondary mb-1 disabled">Analyse</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>AC11.06 - Installer un poste client</td>
+                    <td class="text-center"><span class="badge bg-success">Acquis</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/1FjjL46jabSGVSL5ucctgHSOUu3TqJrval_ktSuLXlac/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/1VYldjhDePkDRa6vWC-c3Lz3WZp3Gppm0U5V_cUjVx0k/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+                <tr class="table-success fw-bold">
+                    <td colspan="4" class="text-center text-uppercase">
+                        RT2 - Connecter les entreprises et les usagers
+                    </td>
+                </tr>
+
+                <tr>
+                    <td rowspan="5" class="fw-bold text-success text-center bg-light">RT2</td>
+                    <td>AC12.01 - Mesurer et analyser les signaux</td>
+                    <td class="text-center"><span class="badge bg-success">Acquis</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/1EP41ELn5bxm5SAMDGaScBjKekmg9u3EMPDxlz8Ir7co/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/1j1iGTNhEABEGzn3rVQyMEpD_l40BZhkA2wJStFntcFk/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>AC12.02 - Caractériser des systèmes de transmission</td>
+                    <td class="text-center"><span class="badge bg-warning text-dark">En cours</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/1omwWwGmCmvyapScI-5ZU9PPIP2ZpcVf_wew2Sk-ft4o/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/1tk98iXAEX-srXRNBTw-gjj-cuIGKaNKiEkeGmxvqxeQ/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>AC12.03 - Déployer des supports de transmission</td>
+                    <td class="text-center"><span class="badge bg-success">Acquis</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/12wsys0qJbcH17daDD-AKMKNNJLYg8v2Z7QkxpCGSRbI/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/16tJXGtnQAEknrqFvVG2RAy4ss1hRiE-JXnImDGt0DFI/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+                <tr
+                    <td>AC12.04 - Connecter les systèmes de ToIP</td>
+                    <td class="text-center"><span class="badge bg-light text-dark border">Non évalué</span></td>
+                    <td class="text-center">
+                        <button class="btn btn-sm btn-outline-secondary mb-1 disabled">Preuve</button>
+                        <button class="btn btn-sm btn-outline-secondary mb-1 disabled">Analyse</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>AC12.05 - Communiquer avec un tiers</td>
+                    <td class="text-center"><span class="badge bg-success">Acquis</span></td>
+                    <td class="text-center">
+                        <a href="https://docs.google.com/document/u/0/d/1SylF19eim131y-1dbX6AVKG9LU2jXKJrTO6CzNSS_p4/edit" class="btn btn-sm btn-outline-primary mb-1">Preuve</a>
+                        <a href="https://docs.google.com/document/u/0/d/1E6mH8iHmy0TbUwcaP64H6G0dmuwSjDc5lxzOaZhsRXQ/edit" class="btn btn-sm btn-outline-dark mb-1">Analyse</a>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+</div>
 {% endblock %}

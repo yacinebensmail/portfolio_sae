@@ -1,38 +1,163 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Mon CV{% endblock %}
+{% block title %}CV - Yacine Bensmail{% endblock %}
 
 {% block body %}
-<div class="alert alert-info text-center">
-    <h2>Futur Administrateur Réseaux & Sécurité</h2>
-    <p>À la recherche d'une alternance</p>
+<div class="row mb-4 align-items-center">
+    <div class="col-md-12">
+        <div class="alert alert-primary text-center shadow-sm">
+            <h1 class="display-5 fw-bold text-uppercase">Yacine BENSMAIL</h1>
+            <h3 class="fw-light">ÉTUDIANT BUT R&T - RECHERCHE ALTERNANCE (2 ANS)</h3>
+            <p class="mb-0"><i class="bi bi-geo-alt-fill"></i> Roanne (42300) | 19 ans | Permis B</p>
+        </div>
+    </div>
 </div>
 
 <div class="row">
-    <div class="col-md-6">
-        <h4>Formations</h4>
-        <ul>
-            <li>BUT Réseaux et Télécommunications – IUT</li>
-            <li>Baccalauréat – Mention Bien</li>
-        </ul>
+    <div class="col-md-4">
+        <!-- Photo et contacts -->
+        <div class="card mb-4 shadow-sm border-0">
+            <div class="card-body text-center">
+                <img src="{{ asset('images/ycn1.jpeg') }}" class="img-fluid rounded-circle mb-3 shadow" style="width: 150px; height: 150px; object-fit: cover;" alt="Photo de Yacine">
+                <div class="d-grid gap-2">
+                    <a href="mailto:yacine.bensmail@etu.univ-st-etienne.fr" class="btn btn-outline-primary btn-sm"><i class="bi bi-envelope-fill"></i> Me contacter</a>
+                    <a href="tel:+33625777494" class="btn btn-outline-secondary btn-sm"><i class="bi bi-telephone-fill"></i> 06 25 77 74 94</a>
+                    <a href="https://www.linkedin.com/in/yacine-bensmail-910426337" target="_blank" class="btn btn-primary btn-sm"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Atouts -->
+        <div class="card mb-4 border-primary">
+            <div class="card-header bg-primary text-white"><i class="bi bi-person-check-fill"></i> Atouts</div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><i class="bi bi-check-circle text-success"></i> Rigoureux</li>
+                    <li class="list-group-item"><i class="bi bi-check-circle text-success"></i> Capacité d'adaptation</li>
+                    <li class="list-group-item"><i class="bi bi-check-circle text-success"></i> Esprit d'équipe</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Langues -->
+        <div class="card mb-4 border-info">
+            <div class="card-header bg-info text-white"><i class="bi bi-translate"></i> Langues</div>
+            <div class="card-body">
+                <p class="mb-1"><strong>Français</strong> <span class="badge bg-success float-end">C1 (TCF)</span></p>
+                <div class="progress mb-3" style="height: 5px;">
+                    <div class="progress-bar bg-success" role="progressbar" style="width: 95%;"></div>
+                </div>
+                
+                <p class="mb-1"><strong>Anglais</strong> <span class="badge bg-primary float-end">B2 (TOEIC)</span></p>
+                <div class="progress mb-3" style="height: 5px;">
+                    <div class="progress-bar bg-primary" role="progressbar" style="width: 75%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Intérêts -->
+        <div class="card mb-4">
+            <div class="card-header"><i class="bi bi-heart-fill text-danger"></i> Intérêts</div>
+            <div class="card-body">
+                <span class="badge bg-light text-dark border p-2 mb-1">Nature & Randonnée</span>
+                <span class="badge bg-light text-dark border p-2 mb-1">Veille technologique</span>
+                <span class="badge bg-light text-dark border p-2 mb-1">Design graphique</span>
+                <span class="badge bg-light text-dark border p-2 mb-1">Athlétisme</span>
+            </div>
+        </div>
     </div>
 
-    <div class="col-md-6">
-        <h4>Compétences</h4>
-        <ul>
-            <li>Réseaux Cisco</li>
-            <li>Linux / Windows Server</li>
-            <li>Symfony / HTML / CSS</li>
-        </ul>
+    <div class="col-md-8">
+        <!-- Formations -->
+        <h3 class="text-primary border-bottom pb-2"><i class="bi bi-mortarboard-fill"></i> Formations</h3>
+        <div class="mb-4">
+            <div class="d-flex justify-content-between">
+                <h5 class="fw-bold">BUT Réseaux & Télécommunications</h5>
+                <span class="text-muted">2025 - Présent</span>
+            </div>
+            <p class="text-info fst-italic">IUT de Roanne</p>
+        </div>
+        <div class="mb-4">
+            <div class="d-flex justify-content-between">
+                <h5 class="fw-bold">Licence 1 Informatique</h5>
+                <span class="text-muted">2024 - 2025</span>
+            </div>
+            <p class="text-muted">Université Mouloud Mammeri de Tizi-Ouzou</p>
+        </div>
+        <div class="mb-4">
+            <div class="d-flex justify-content-between">
+                <h5 class="fw-bold">Bac Technique Mathématiques</h5>
+                <span class="text-muted">2023 - 2024</span>
+            </div>
+            <p class="text-muted">Lycée Ali Bennour, Tadmait | <span class="badge bg-success">Mention Bien (Génie Mécanique)</span></p>
+        </div>
+
+        <!-- Compétences Techniques -->
+        <h3 class="text-primary border-bottom pb-2 mt-4"><i class="bi bi-cpu-fill"></i> Compétences Techniques</h3>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card border-0 bg-light mb-3">
+                    <div class="card-body p-3">
+                        <h6 class="card-title fw-bold text-dark">Réseaux & Architecture</h6>
+                        <p class="card-text small">
+                            Modèle OSI/TCP-IP, IPv4/IPv6 (Subnetting, VLSM), VLANs (802.1Q), STP, OSPF/RIP, DHCP, DNS, NAT/PAT.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card border-0 bg-light mb-3">
+                    <div class="card-body p-3">
+                        <h6 class="card-title fw-bold text-dark">Sécurité & Système</h6>
+                        <p class="card-text small">
+                            ACLs, SSH, Port Security. Linux (Debian/Ubuntu, Bash), Windows Server (AD, GPO), Virtualisation (VMware/VirtualBox).
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                 <p><strong>Outils & Dev :</strong> <span class="badge bg-secondary">Python</span> <span class="badge bg-secondary">Wireshark</span> <span class="badge bg-secondary">Packet Tracer</span> <span class="badge bg-secondary">Câblage Cuivre/Fibre</span></p>
+            </div>
+        </div>
+
+        <!-- Expériences & Réalisations -->
+        <h3 class="text-primary border-bottom pb-2 mt-4"><i class="bi bi-briefcase-fill"></i> Expériences & Réalisations</h3>
+        
+        <div class="card mb-3 border-start border-4 border-primary shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Projets Académiques & Labs R&T</h5>
+                <h6 class="card-subtitle mb-2 text-muted">IUT de Roanne | Mise en situation professionnelle</h6>
+                <ul class="small mt-2">
+                    <li><strong>Administration Services :</strong> Configuration DHCP, DNS, TFTP, SSH.</li>
+                    <li><strong>Routage & Commutation :</strong> VLANs, Trunking, Router-on-a-Stick, Routes statiques.</li>
+                    <li><strong>Sécurité Niveau 1 :</strong> Port Security, ACLs, Hardening.</li>
+                    <li><strong>Hardware :</strong> Câblage RJ45, Fibre Optique, assemblage PC.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card mb-3 border-start border-4 border-secondary shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between">
+                    <h5 class="card-title">Responsable de magasin (Boulangerie)</h5>
+                    <small class="text-muted">Job d'été / Étudiant</small>
+                </div>
+                <p class="card-text small">
+                    Gestion autonome de l'espace de vente et de la caisse. Accueil client, gestion de conflits. Respect des procédures d'hygiène.
+                </p>
+            </div>
+        </div>
     </div>
 </div>
 {% endblock %}
 
 {% block javascripts %}
+{{ parent() }}
 <script>
+    // Impression automatique si ?print=true
     const urlParams = new URLSearchParams(window.location.search);
     if (urlParams.get('print') === 'true') {
-        setTimeout(() => window.print(), 500);
+        setTimeout(function() { window.print(); }, 500);
     }
 </script>
 {% endblock %}

@@ -3,31 +3,42 @@
 {% block title %}Home - Welcome{% endblock %}
 
 {% block body %}
-<div class="row align-items-center">
-    <div class="col-md-4 text-center">
-        <img src="{{ asset('images/ta_photo.jpg') }}" alt="My Profile Picture" class="img-fluid rounded-circle shadow" style="max-width: 200px;">
-    </div>
-    <div class="col-md-8">
-        <h1 class="display-4">Hello, I am [TON PRÉNOM] [TON NOM]</h1>
-        <h3 class="text-muted">BUT R&T Student - Group [A/B/C]</h3>
-        <p class="lead">
-            Passionate about cybersecurity and network architecture, I am looking for an apprenticeship starting September 2026.
-        </p>
-        <ul class="list-unstyled">
-            <li><i class="bi bi-envelope"></i> ton.email@etu.univ-st-etienne.fr</li>
-            <li><i class="bi bi-phone"></i> 06 00 00 00 00</li>
-        </ul>
-    </div>
-</div>
+<div class="container mt-5">
+    <div class="row align-items-center mb-5">
+        <!-- Photo -->
+        <div class="col-md-4 text-center mb-4 mb-md-0">
+            <img src="{{ asset('images/ycn3.jpeg') }}" alt="Ma photo" class="img-fluid rounded-circle shadow" style="max-width: 200px; border: 3px solid #0d6efd;">
+        </div>
 
-<hr class="my-4">
+        <!-- Logos et texte -->
+        <div class="col-md-8 text-center text-md-start">
+            <div class="d-flex justify-content-center justify-content-md-start align-items-center mb-3" style="gap: 30px;">
+                <img src="{{ asset('images/logo_iut.png') }}" alt="Logo IUT Roanne" class="img-fluid" style="max-height: 120px;">
+                <img src="{{ asset('images/logo_rt.png') }}" alt="Logo RT" class="img-fluid" style="max-height: 120px;">
+            </div>
 
-<div class="card border-primary mb-3" style="max-width: 100%;">
-  <div class="card-header">More about me</div>
-  <div class="card-body">
-    <h4 class="card-title">Discover my world</h4>
-    <p class="card-text">Beyond networks, I have passions that drive my creativity and rigor.</p>
-    <a href="{{ path('app_hobbies') }}" class="btn btn-primary">Pour en savoir plus (Learn More)</a>
-  </div>
+            <h1 class="display-4 fw-bold">Hello, I am Yacine Bensmail</h1>
+            <h3 class="text-muted mb-3">BUT R&T Student - Group B</h3>
+            <p class="lead">
+                Passionate about cybersecurity and network architecture, I am looking for an apprenticeship starting September 2026.
+            </p>
+
+            <ul class="list-unstyled d-flex justify-content-center justify-content-md-start gap-4 mt-3">
+                <li><i class="bi bi-envelope"></i> yacine.bensmail@etu.univ-st-etienne.fr</li>
+                <li><i class="bi bi-phone"></i> 06 25 77 74 94</li>
+            </ul>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <div class="card border-primary mb-3 text-center">
+        <div class="card-header bg-primary text-white">More about me</div>
+        <div class="card-body">
+            <h4 class="card-title">Discover my world</h4>
+            <p class="card-text">Beyond networks, I have passions that drive my creativity and rigor. Explore my portfolio and hobbies to learn more about my skills and projects.</p>
+            <a href="{{ path('app_portfolio') }}" class="btn btn-primary">Pour en savoir plus (Learn More)</a>
+        </div>
+    </div>
 </div>
 {% endblock %}

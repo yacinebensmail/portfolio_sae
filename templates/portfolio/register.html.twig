@@ -1,25 +1,19 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Inscription{% endblock %}
+{% block title %}Accès CV{% endblock %}
 
 {% block body %}
-    <h1>Accès au CV complet</h1>
-    <p>Veuillez remplir ce formulaire pour télécharger ou imprimer mon CV.</p>
+<h1>Accès au CV complet</h1>
+<p>Veuillez remplir ce formulaire pour télécharger mon CV.</p>
 
-    <div class="row">
-        <div class="col-md-6 offset-md-3">
-            {{ form_start(form) }}
-                <div class="mb-3">
-                    {{ form_row(form.nom, {'attr': {'class': 'form-control'}}) }}
-                </div>
-                <div class="mb-3">
-                    {{ form_row(form.prenom, {'attr': {'class': 'form-control'}}) }}
-                </div>
-                <div class="mb-3">
-                    {{ form_row(form.email, {'attr': {'class': 'form-control'}}) }}
-                </div>
-                {{ form_widget(form.save) }}
-            {{ form_end(form) }}
-        </div>
+<div class="row">
+    <div class="col-md-6 offset-md-3">
+        {{ form_start(form) }}
+            <div class="mb-3">{{ form_row(form.nom, {'attr': {'class': 'form-control'}}) }}</div>
+            <div class="mb-3">{{ form_row(form.prenom, {'attr': {'class': 'form-control'}}) }}</div>
+            <div class="mb-3">{{ form_row(form.email, {'attr': {'class': 'form-control'}}) }}</div>
+            {{ form_widget(form.save) }}
+        {{ form_end(form) }}
     </div>
+</div>
 {% endblock %}
